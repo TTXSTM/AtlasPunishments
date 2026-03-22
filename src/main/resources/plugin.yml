@@ -1,0 +1,65 @@
+name: AtlasPunishments
+version: ${version}
+main: com.example.punishments.PunishmentsPlugin
+api-version: '1.21.10'
+authors:
+  - OpenAI
+description: Production-ready punishment system for Paper.
+commands:
+  ban:
+    description: Permanently ban a player.
+    usage: /ban <player> <reason...>
+    permission: atlaspunishments.ban
+  tempban:
+    description: Temporarily ban a player.
+    usage: /tempban <player> <duration> <reason...>
+    permission: atlaspunishments.tempban
+  mute:
+    description: Permanently mute a player.
+    usage: /mute <player> <reason...>
+    permission: atlaspunishments.mute
+  tempmute:
+    description: Temporarily mute a player.
+    usage: /tempmute <player> <duration> <reason...>
+    permission: atlaspunishments.tempmute
+  ipban:
+    description: Ban a player's IP.
+    usage: /ipban <player> <reason...>
+    permission: atlaspunishments.ipban
+  kick:
+    description: Kick an online player.
+    usage: /kick <player> <reason...>
+    permission: atlaspunishments.kick
+  unban:
+    description: Remove active bans from a player.
+    usage: /unban <player> [reason...]
+    permission: atlaspunishments.unban
+  unmute:
+    description: Remove active mutes from a player.
+    usage: /unmute <player> [reason...]
+    permission: atlaspunishments.unmute
+  history:
+    description: View punishment history for a player.
+    usage: /history <player>
+    permission: atlaspunishments.history
+permissions:
+  atlaspunishments.ban:
+    default: op
+  atlaspunishments.tempban:
+    default: op
+  atlaspunishments.mute:
+    default: op
+  atlaspunishments.tempmute:
+    default: op
+  atlaspunishments.ipban:
+    default: op
+  atlaspunishments.kick:
+    default: op
+  atlaspunishments.unban:
+    default: op
+  atlaspunishments.unmute:
+    default: op
+  atlaspunishments.history:
+    default: op
+  atlaspunishments.history.others:
+    default: op

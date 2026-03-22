@@ -1,0 +1,32 @@
+storage:
+  type: sqlite
+  mongodb:
+    uri: "mongodb://localhost:27017"
+    database: "atlaspunishments"
+    collection: "punishments"
+  mysql:
+    host: "127.0.0.1"
+    port: 3306
+    database: "atlaspunishments"
+    username: "root"
+    password: "change-me"
+    pool:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout-ms: 10000
+      idle-timeout-ms: 600000
+      max-lifetime-ms: 1800000
+  sqlite:
+    file: "atlaspunishments.db"
+    pool:
+      maximum-pool-size: 4
+      minimum-idle: 1
+      connection-timeout-ms: 10000
+      idle-timeout-ms: 600000
+      max-lifetime-ms: 1800000
+settings:
+  cleanup-interval-seconds: 300
+  database-executor-threads: 4
+  chat-cache-ttl-seconds: 3
+  date-time-format: "yyyy-MM-dd HH:mm:ss"
+  default-timezone: "UTC"

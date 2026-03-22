@@ -1,0 +1,36 @@
+title: "&8Punishment History: &f%player%"
+size: 54
+filler:
+  enabled: true
+  material: "GRAY_STAINED_GLASS_PANE"
+  name: " "
+  lore: []
+history-item:
+  material: "PAPER"
+  display-name: "&c%type% &8- &f%reason%"
+  lore:
+    - "&7Player: &f%player%"
+    - "&7Type: &f%type%"
+    - "&7Actor: &f%actor%"
+    - "&7Reason: &f%reason%"
+    - "&7Created: &f%created_at%"
+    - "&7Expires: &f%expires_at%"
+    - "&7Status: &f%status%"
+previous-page:
+  slot: 45
+  material: "ARROW"
+  name: "&ePrevious Page"
+  lore:
+    - "&7Go to page &f%page%"
+next-page:
+  slot: 53
+  material: "ARROW"
+  name: "&eNext Page"
+  lore:
+    - "&7Go to page &f%page%"
+close-button:
+  slot: 49
+  material: "BARRIER"
+  name: "&cClose"
+  lore:
+    - "&7Close this menu."
