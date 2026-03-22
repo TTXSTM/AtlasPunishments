@@ -1,7 +1,7 @@
 storage:
-  type: sqlite
+  type: mongodb
   mongodb:
-    uri: "mongodb://localhost:27017"
+    uri: "mongodb://127.0.0.1:27017"
     database: "atlaspunishments"
     collection: "punishments"
   mysql:
